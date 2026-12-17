@@ -33,7 +33,7 @@
         radial-gradient(circle at 88% 16%, rgba(235, 212, 152, 0.18), transparent 34%),
         var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft JhengHei", "Noto Sans CJK SC", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", "Microsoft JhengHei", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.72;
       -webkit-font-smoothing: antialiased;
     }
@@ -110,6 +110,7 @@
 
     .lang-switch {
       display: inline-flex;
+      flex-wrap: wrap;
       background: var(--surface-soft);
       padding: 3px;
       border-radius: 999px;
@@ -293,6 +294,15 @@
       .topbar {
         padding: 12px 14px;
       }
+
+      .lang-switch {
+        border-radius: 14px;
+      }
+
+      .lang-btn {
+        padding: 5px 9px;
+        font-size: 0.82rem;
+      }
     }
   </style>
 </head>
@@ -309,6 +319,8 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">English</button>
           <button type="button" class="lang-btn" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
           <button type="button" class="lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
         </div>
       </div>
     </header>
@@ -511,6 +523,138 @@
           </div>
         </section>
       </article>
+
+      <!-- Japanese -->
+      <article class="lang-panel" data-lang-panel="ja" lang="ja">
+        <h1>サポート</h1>
+        <p class="meta">
+          アプリ名：<strong>Stardust &amp; Sprout</strong> &middot;
+          開発者：<strong>Star Sprout Studio</strong>
+        </p>
+
+        <div class="cta-box">
+          <div class="cta-text">
+            <p class="cta-title">Star Sprout Studio へのお問い合わせ</p>
+            <p>
+              Stardust &amp; Sprout のプレイ中に問題が発生した場合や、バグ報告・ご要望がある場合は、
+              <a href="mailto:MirMirror@outlook.com">MirMirror@outlook.com</a> までメールでお問い合わせください。通常 2&ndash;3 営業日以内にご返信いたします。
+            </p>
+          </div>
+          <a class="cta-btn" href="mailto:MirMirror@outlook.com?subject=Stardust%20%26%20Sprout%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88">サポートメールを送る</a>
+        </div>
+
+        <section>
+          <h2>1. サポートのご案内</h2>
+          <p>
+            <strong>Stardust &amp; Sprout</strong> 公式サポートページへようこそ。本作は <strong>Star Sprout Studio</strong> が開発した、完全オフラインで遊べるシングルプレイ用シミュレーション・サンドボックスゲームです。
+          </p>
+        </section>
+
+        <section>
+          <h2>2. 不具合報告の際にお知らせいただきたい情報</h2>
+          <p>原因の特定と修正を迅速に行うため、お問い合わせの際は以下の情報をあわせてお知らせいただけますと幸いです：</p>
+          <ul>
+            <li>ご利用の端末名（例：iPhone 15 Pro、iPad Air など）。</li>
+            <li>OS のバージョン（例：iOS 18.2、macOS 15 など）。</li>
+            <li>タイトル画面または設定画面に表示されているゲームのバージョン。</li>
+            <li>問題が発生した際の手順や状況の説明（スクリーンショットを添付していただけると大変助かります）。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. よくある質問（FAQ）</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">プレイするにはインターネット接続が必要ですか？</p>
+            <p>いいえ。Stardust &amp; Sprout は完全オフラインのシングルプレイゲームのため、機内モードやネットワーク接続のない環境でもいつでもお楽しみいただけます。</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">広告やアプリ内課金はありますか？</p>
+            <p>いいえ。本作は買い切り型のゲームであり、広告や追加のアプリ内課金は一切ありません。</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">セーブデータはどこに保存されますか？</p>
+            <p>すべてのセーブデータと設定はお客様のデバイスローカルにのみ保存され、クラウドや外部サーバーへアップロードされることはありません。アプリをアンインストールするとローカルのセーブデータも削除されますのでご注意ください。</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">返金を申請するにはどうすればよいですか？</p>
+            <p>
+              App Store でのご購入および返金は Apple が一括して管理しております。
+              <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>
+              に Apple Account でサインインのうえ、返金手続きを行ってください。
+            </p>
+          </div>
+        </section>
+      </article>
+
+      <!-- Korean -->
+      <article class="lang-panel" data-lang-panel="ko" lang="ko">
+        <h1>고객 지원</h1>
+        <p class="meta">
+          앱 이름: <strong>Stardust &amp; Sprout</strong> &middot;
+          개발자: <strong>Star Sprout Studio</strong>
+        </p>
+
+        <div class="cta-box">
+          <div class="cta-text">
+            <p class="cta-title">Star Sprout Studio에 문의하기</p>
+            <p>
+              Stardust &amp; Sprout 이용 중 도움이 필요하거나 버그를 발견하셨거나 제안 사항이 있으시면
+              <a href="mailto:MirMirror@outlook.com">MirMirror@outlook.com</a>으로 이메일을 보내 주세요. 보통 영업일 기준 2&ndash;3일 이내에 답변드립니다.
+            </p>
+          </div>
+          <a class="cta-btn" href="mailto:MirMirror@outlook.com?subject=Stardust%20%26%20Sprout%20%EA%B3%A0%EA%B0%9D%20%EC%A7%80%EC%9B%90">지원 이메일 보내기</a>
+        </div>
+
+        <section>
+          <h2>1. 지원 안내</h2>
+          <p>
+            <strong>Stardust &amp; Sprout</strong> 공식 고객 지원 페이지에 오신 것을 환영합니다. 본 게임은 <strong>Star Sprout Studio</strong>가 개발한 완전 오프라인 싱글플레이 시뮬레이션 및 샌드박스 게임입니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. 버그 제보 시 함께 보내주시면 좋은 정보</h2>
+          <p>문제를 더 빠르게 확인하고 해결할 수 있도록 문의 이메일에 아래 정보를 함께 적어 주시면 큰 도움이 됩니다:</p>
+          <ul>
+            <li>사용 중인 기기 모델명(예: iPhone 15 Pro, iPad Air 등).</li>
+            <li>운영체제 버전(예: iOS 18.2 또는 macOS 15).</li>
+            <li>게임 타이틀 화면 또는 설정 화면에 표시된 게임 버전.</li>
+            <li>문제 발생 당시의 상황 및 재현 방법(스크린샷을 첨부해 주시면 더욱 도움이 됩니다).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. 자주 묻는 질문(FAQ)</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">게임을 플레이하려면 인터넷 연결이 필요한가요?</p>
+            <p>아니요. Stardust &amp; Sprout는 100% 오프라인 싱글플레이 게임으로, 비행기 탑승 모드나 인터넷이 없는 환경에서도 언제든 정상적으로 플레이할 수 있습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">게임 내에 광고나 앱 내 구입(인앱 결제)이 있나요?</p>
+            <p>아니요. 본 게임은 1회 유료 구매 방식이며, 광고나 추가 앱 내 구입 항목이 전혀 없습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">저장 데이터(세이브 파일)는 어디에 저장되나요?</p>
+            <p>모든 게임 저장 데이터와 설정은 사용자의 기기 내부에만 저장되며 클라우드나 외부 서버로 업로드되지 않습니다. 앱을 삭제하면 기기에 저장된 로컬 세이브 데이터도 함께 삭제되므로 유의해 주세요.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">환불은 어떻게 요청하나요?</p>
+            <p>
+              App Store의 결제 및 환불은 Apple에서 직접 관리합니다.
+              <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>에
+              Apple 계정으로 로그인하여 환불을 요청하실 수 있습니다.
+            </p>
+          </div>
+        </section>
+      </article>
     </main>
 
     <footer>
@@ -523,12 +667,16 @@
       var titles = {
         en: "Support — Stardust & Sprout",
         "zh-Hans": "技术支持 — Stardust & Sprout",
-        "zh-Hant": "技術支援 — Stardust & Sprout"
+        "zh-Hant": "技術支援 — Stardust & Sprout",
+        ja: "サポート — Stardust & Sprout",
+        ko: "고객 지원 — Stardust & Sprout"
       };
       var privacyLabels = {
         en: "Privacy Policy",
         "zh-Hans": "隐私政策",
-        "zh-Hant": "隱私權政策"
+        "zh-Hant": "隱私權政策",
+        ja: "プライバシーポリシー",
+        ko: "개인정보 처리방침"
       };
 
       function normalizeLang(raw) {
@@ -541,6 +689,8 @@
         if (v === "zh" || v === "zh-hans" || v === "zh-cn" || v === "zh-sg" || v.indexOf("zh-") === 0) {
           return "zh-Hans";
         }
+        if (v === "ja" || v === "jp" || v.indexOf("ja-") === 0) return "ja";
+        if (v === "ko" || v === "kr" || v.indexOf("ko-") === 0) return "ko";
         return null;
       }
 
@@ -548,8 +698,12 @@
         var params = new URLSearchParams(window.location.search);
         var fromQuery = normalizeLang(params.get("lang"));
         if (fromQuery) return fromQuery;
-        var navLang = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
-        return normalizeLang(navLang) || "en";
+        var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+        for (var i = 0; i < langs.length; i++) {
+          var matched = normalizeLang(langs[i]);
+          if (matched) return matched;
+        }
+        return "en";
       }
 
       function applyLang(lang) {

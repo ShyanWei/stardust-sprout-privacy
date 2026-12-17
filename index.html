@@ -33,7 +33,7 @@
         radial-gradient(circle at 88% 16%, rgba(235, 212, 152, 0.18), transparent 34%),
         var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft JhengHei", "Noto Sans CJK SC", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", "Microsoft JhengHei", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.72;
       -webkit-font-smoothing: antialiased;
     }
@@ -110,6 +110,7 @@
 
     .lang-switch {
       display: inline-flex;
+      flex-wrap: wrap;
       background: var(--surface-soft);
       padding: 3px;
       border-radius: 999px;
@@ -251,6 +252,15 @@
       .topbar {
         padding: 12px 14px;
       }
+
+      .lang-switch {
+        border-radius: 14px;
+      }
+
+      .lang-btn {
+        padding: 5px 9px;
+        font-size: 0.82rem;
+      }
     }
   </style>
 </head>
@@ -267,6 +277,8 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">English</button>
           <button type="button" class="lang-btn" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
           <button type="button" class="lang-btn" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
         </div>
       </div>
     </header>
@@ -514,6 +526,166 @@
           </div>
         </section>
       </article>
+
+      <!-- Japanese -->
+      <article class="lang-panel" data-lang-panel="ja" lang="ja">
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">
+          アプリ名：<strong>Stardust &amp; Sprout</strong> &middot;
+          開発者：<strong>Star Sprout Studio</strong> &middot;
+          発効日：2026年12月13日
+        </p>
+
+        <div class="summary-box">
+          <p class="summary-title">プライバシーの概要</p>
+          <p>
+            <strong>Stardust &amp; Sprout</strong> は買い切り型の、完全オフラインで遊べるシングルプレイ用シミュレーション・サンドボックスゲームです。
+            <strong>Star Sprout Studio は、お客様の個人データを一切収集、保存、送信、共有、販売いたしません。</strong>
+          </p>
+        </div>
+
+        <section>
+          <h2>1. 概要</h2>
+          <p>
+            本プライバシーポリシーは、お客様が <strong>Stardust &amp; Sprout</strong> をプレイされる際の <strong>Star Sprout Studio</strong> における情報の取り扱いについて説明するものです。
+            本ゲームは、アカウント登録、トラッキング、広告を一切含まない、完全オフラインのシングルプレイ体験として設計されています。
+          </p>
+        </section>
+
+        <section>
+          <h2>2. 収集しない情報</h2>
+          <p>Stardust &amp; Sprout は、個人情報・非個人情報を問わず、いかなるデータも収集・外部送信いたしません。これには以下が含まれますが、これらに限定されません：</p>
+          <ul>
+            <li>氏名、メールアドレス、アカウント認証情報、その他の連絡先情報。</li>
+            <li>デバイス識別子、広告識別子（IDFA）、IPアドレス、および正確またはおおよその位置情報。</li>
+            <li>ゲームプレイのテレメトリ、利用状況の分析、開発者サーバーへ送信されるクラッシュログ、行動トラッキング。</li>
+            <li>写真、連絡先、マイク、カメラ、その他デバイスのセンサーデータ。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. ローカルセーブデータ</h2>
+          <p>
+            ゲームの進行状況、サンドボックスの作成データ、各種設定は、すべてお客様のデバイスローカルにのみ保存されます。
+            Star Sprout Studio がお客様のセーブデータにアクセスすることはなく、外部サーバーや iCloud へのデータ同期も行いません。
+            アプリをアンインストールすると、デバイスの OS の標準仕様に従い、ローカルのセーブデータも削除されます。
+          </p>
+        </section>
+
+        <section>
+          <h2>4. 第三者サービスおよび App Store での購入</h2>
+          <p>
+            Stardust &amp; Sprout には、第三者の広告ネットワーク、分析 SDK、アプリ内課金は一切含まれていません。
+            Apple App Store を通じて本ゲームを購入・ダウンロードされる場合、決済処理は Apple の
+            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple プライバシーポリシー</a>
+            に従って Apple が直接管理します。Star Sprout Studio がお客様の決済情報や請求明細を受け取ることはありません。
+          </p>
+        </section>
+
+        <section>
+          <h2>5. お子様のプライバシー</h2>
+          <p>
+            Stardust &amp; Sprout はすべてのユーザーから一切のデータを収集しないため、13歳未満のお子様（またはお住まいの地域の法律で定められた法定年齢未満の未成年者）の個人情報を故意・過失を問わず収集することはありません。
+          </p>
+        </section>
+
+        <section>
+          <h2>6. 本ポリシーの変更</h2>
+          <p>
+            今後のアップデートによりユーザーデータを取り扱う機能（任意のクラウドセーブ機能など）を追加する場合は、当該機能のリリース前に本プライバシーポリシーを改定し、新たな発効日を明記いたします。
+          </p>
+        </section>
+
+        <section>
+          <h2>7. お問い合わせ</h2>
+          <p>本プライバシーポリシーまたは Stardust &amp; Sprout に関してご質問がございましたら、下記までお問い合わせください：</p>
+          <div class="contact-box">
+            <p><strong>開発者：</strong>Star Sprout Studio</p>
+            <p><strong>メール：</strong><a href="mailto:MirMirror@outlook.com">MirMirror@outlook.com</a></p>
+            <p><strong>サポートページ：</strong><a href="./support.html?lang=ja">Stardust &amp; Sprout サポートページ</a></p>
+          </div>
+        </section>
+      </article>
+
+      <!-- Korean -->
+      <article class="lang-panel" data-lang-panel="ko" lang="ko">
+        <h1>개인정보 처리방침</h1>
+        <p class="meta">
+          앱 이름: <strong>Stardust &amp; Sprout</strong> &middot;
+          개발자: <strong>Star Sprout Studio</strong> &middot;
+          시행일: 2026년 12월 13일
+        </p>
+
+        <div class="summary-box">
+          <p class="summary-title">개인정보 보호 요약</p>
+          <p>
+            <strong>Stardust &amp; Sprout</strong>는 100% 오프라인으로 실행되는 유료 싱글플레이 시뮬레이션 및 샌드박스 게임입니다.
+            <strong>Star Sprout Studio는 사용자의 어떠한 개인정보도 수집, 저장, 전송, 공유 또는 판매하지 않습니다.</strong>
+          </p>
+        </div>
+
+        <section>
+          <h2>1. 개요</h2>
+          <p>
+            본 개인정보 처리방침은 사용자가 <strong>Stardust &amp; Sprout</strong>를 플레이할 때 <strong>Star Sprout Studio</strong>가 정보를 처리하는 방식을 설명합니다.
+            본 게임은 계정 로그인, 추적, 광고 없이 완전히 오프라인에서 즐길 수 있는 독립형 싱글플레이 게임으로 제작되었습니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. 수집하지 않는 정보</h2>
+          <p>Stardust &amp; Sprout는 개인정보 및 비개인정보를 포함하여 어떠한 데이터도 수집하거나 외부로 전송하지 않습니다. 여기에는 다음 항목이 포함됩니다:</p>
+          <ul>
+            <li>이름, 이메일 주소, 계정 정보 및 기타 연락처 정보.</li>
+            <li>기기 식별자, 광고 식별자(IDFA), IP 주소 및 정밀하거나 대략적인 위치 정보.</li>
+            <li>게임플레이 원격 측정 데이터, 분석 데이터, 개발자 서버로 전송되는 충돌 로그 또는 행동 추적 정보.</li>
+            <li>사진, 연락처, 마이크, 카메라 및 기타 기기 센서 데이터.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. 로컬 저장 데이터</h2>
+          <p>
+            게임 진행 상황, 샌드박스 제작 데이터 및 환경 설정은 모두 사용자의 기기 내부에만 저장됩니다.
+            Star Sprout Studio는 사용자의 저장 파일에 접근할 수 없으며, 게임은 외부 서버나 iCloud로 데이터를 동기화하지 않습니다.
+            앱을 삭제하면 기기 운영체제의 기본 동작에 따라 로컬 저장 데이터도 함께 삭제됩니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. 제3자 서비스 및 App Store 결제</h2>
+          <p>
+            Stardust &amp; Sprout에는 제3자 광고 네트워크, 분석 SDK 또는 앱 내 구입 기능이 포함되어 있지 않습니다.
+            Apple App Store를 통해 게임을 구매하거나 다운로드할 때 결제 절차는 Apple이
+            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침</a>에 따라 직접 처리하며,
+            Star Sprout Studio는 사용자의 결제 정보나 청구 내역을 전달받지 않습니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. 아동의 개인정보 보호</h2>
+          <p>
+            Stardust &amp; Sprout는 어떠한 사용자로부터도 데이터를 수집하지 않으므로, 만 13세 미만 아동(또는 거주 지역의 관련 법률이 정하는 연령 미만의 미성년자)의 개인정보 역시 수집하지 않습니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. 개인정보 처리방침의 변경</h2>
+          <p>
+            향후 업데이트를 통해 사용자 데이터를 처리하는 기능(예: 선택적 클라우드 저장)이 추가되는 경우, 해당 기능을 출시하기 전에 본 개인정보 처리방침과 시행일을 업데이트하여 안내하겠습니다.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. 문의하기</h2>
+          <p>본 개인정보 처리방침 또는 Stardust &amp; Sprout에 대해 궁금한 점이 있으시면 아래로 문의해 주세요:</p>
+          <div class="contact-box">
+            <p><strong>개발자:</strong> Star Sprout Studio</p>
+            <p><strong>이메일:</strong> <a href="mailto:MirMirror@outlook.com">MirMirror@outlook.com</a></p>
+            <p><strong>고객 지원:</strong> <a href="./support.html?lang=ko">Stardust &amp; Sprout 고객 지원 페이지</a></p>
+          </div>
+        </section>
+      </article>
     </main>
 
     <footer>
@@ -526,12 +698,16 @@
       var titles = {
         en: "Privacy Policy — Stardust & Sprout",
         "zh-Hans": "隐私政策 — Stardust & Sprout",
-        "zh-Hant": "隱私權政策 — Stardust & Sprout"
+        "zh-Hant": "隱私權政策 — Stardust & Sprout",
+        ja: "プライバシーポリシー — Stardust & Sprout",
+        ko: "개인정보 처리방침 — Stardust & Sprout"
       };
       var supportLabels = {
         en: "Support",
         "zh-Hans": "技术支持",
-        "zh-Hant": "技術支援"
+        "zh-Hant": "技術支援",
+        ja: "サポート",
+        ko: "고객 지원"
       };
 
       function normalizeLang(raw) {
@@ -544,6 +720,8 @@
         if (v === "zh" || v === "zh-hans" || v === "zh-cn" || v === "zh-sg" || v.indexOf("zh-") === 0) {
           return "zh-Hans";
         }
+        if (v === "ja" || v === "jp" || v.indexOf("ja-") === 0) return "ja";
+        if (v === "ko" || v === "kr" || v.indexOf("ko-") === 0) return "ko";
         return null;
       }
 
@@ -551,8 +729,12 @@
         var params = new URLSearchParams(window.location.search);
         var fromQuery = normalizeLang(params.get("lang"));
         if (fromQuery) return fromQuery;
-        var navLang = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
-        return normalizeLang(navLang) || "en";
+        var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+        for (var i = 0; i < langs.length; i++) {
+          var matched = normalizeLang(langs[i]);
+          if (matched) return matched;
+        }
+        return "en";
       }
 
       function applyLang(lang) {
